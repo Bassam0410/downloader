@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Free Audio Downloader - Download MP3s from YouTube & More</title>
+    <meta
+      name="description"
+      content="Download free audio tracks from YouTube, SoundCloud, and other platforms quickly and easily. Fast, safe, and unlimited audio downloads in MP3, WAV, and FLAC."
+    />
+    <meta
+      name="keywords"
+      content="audio downloader, free mp3 download, YouTube audio download, download music, SoundCloud downloader"
+    />
+    <meta name="author" content="Your Name or Your Company" />
+    <meta name="robots" content="index, follow" />
+    <meta
+      property="og:title"
+      content="Free Audio Downloader - Download MP3s from YouTube & More"
+    />
+    <meta
+      property="og:description"
+      content="Download free audio tracks from YouTube, SoundCloud, and other platforms quickly and easily."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yourwebsite.com" />
+    <meta property="og:image" content="https://yourwebsite.com/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Free Audio Downloader - Download MP3s from YouTube & More"
+    />
+    <meta
+      name="twitter:description"
+      content="Download free audio tracks from YouTube, SoundCloud, and other platforms quickly and easily."
+    />
+    <meta
+      name="twitter:image"
+      content="https://yourwebsite.com/twitter-image.jpg"
+    />
+    <link rel="canonical" href="https://yourwebsite.com" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=GFS+Didot&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=GFS+Didot&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="audiologo.png" />
+  </head>
+
+  <body>
+    <main id="main">
+      <div class="container">
+        <h1>🎵 Free Audio Downloader</h1>
+        <h3 style="text-align: center; margin-bottom: 20px; color: #9fa1a2">
+          Easily download audio tracks from YouTube <br />
+          and many other platforms <br />
+          — fast, free, and unlimited.
+        </h3>
+
+        <h2 class="feature">Features:</h2>
+        <ul>
+          <li>Download audio in MP3, WAV, or FLAC formats</li>
+          <li>Extract audio directly from videos</li>
+          <li>Supports YouTube, SoundCloud, Spotify, and more</li>
+          <li>No ads, no registration, no limits</li>
+          <li>Simple, clean, and fast</li>
+        </ul>
+
+        <form
+          action="/download"
+          method="post"
+          style="width: 100%; max-width: 500px"
+          class="download-form"
+        >
+          <input
+            type="url"
+            name="url"
+            placeholder="Paste the audio URL here"
+            id="url"
+            required
+            autocomplete="off"
+          />
+          <input
+            type="submit"
+            value="Start Downloading"
+            class="button"
+            id="submit"
+          />
+        </form>
+
+        <% if (locals.videos) { %>
+        <h3 style="margin-top: 40px; color: #9fa1a2">
+          Audio Download Completed Successfully!
+        </h3>
+        <a href="./audio.mp3" download="audio.mp3" class="button"> Download </a>
+        <% } %>
+      </div>
+    </main>
+    <div class="loading" id="loading" style="display: none; margin-top: 20px">
+      <div class="wifi-animation">
+        <div class="bar bar1"></div>
+        <div class="bar bar2"></div>
+        <div class="bar bar3"></div>
+        <div class="bar bar4"></div>
+      </div>
+    </div>
+    <footer>
+      <p>&copy; <span id="year"></span></p>
+      <a href="/">Generate</a>
+      <a href="/update">Updates</a>
+      <p>
+        Powered by
+        <a target="_blank" href="https://github.com/Bassam-Radwan">Bassam</a>
+      </p>
+    </footer>
+    <script src="/main.js"></script>
+  </body>
+</html>
